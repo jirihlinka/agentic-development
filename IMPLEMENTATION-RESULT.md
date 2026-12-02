@@ -6,7 +6,8 @@ Copy this structure into the project's usual result location, an authorized PR d
 
 - **Status:** Use the installed skill's completion status. Note any scope where the work is implemented and a required check remains open.
 - **Target and base:** Repository or workspace and starting revision.
-- **Tested revision and delivery:** Commit or working-tree identity and the location of the changes. If publication or deployment was authorized, include the independently verified target.
+- **Tested revision:** Commit or working-tree identity and the location of the changes.
+- **GitHub delivery:** Verified repository, branch and commit link. If the push is blocked or the request calls for local-only delivery, give the local commit and the reason. Record any separately authorized and verified PR, merge, release or deployment.
 
 ## Delivered behavior and design
 
@@ -27,4 +28,4 @@ Include focused slice tests and relevant regression, lint, build and package che
 
 - Identify each failed or blocked criterion, the specific remaining prerequisite, its impact and the next action.
 - Record material assumptions, pre-existing failures and scope changes. If offload or fallback affected delivery, summarize the executed routing and result using available skill evidence.
-- Claim verified completion only when the required criteria have passed. Describe which GitHub or production actions actually occurred when those actions were in scope.
+- Claim verified completion only when the required criteria have passed. For GitHub-backed implementation, include the verified remote revision before claiming delivery complete, unless the request explicitly permits local-only delivery.

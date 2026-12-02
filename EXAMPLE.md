@@ -25,4 +25,4 @@ Assign one worker an isolated checkout at the verified implementation base. Allo
 
 ## Example implementation result
 
-**Illustrative status: BLOCKED.** The hypothetical implementation and synthetic CLI rehearsal are complete. The importer usage and recovery instructions explain how to replay the same file. The required staging comparison is open because there is no authorized staging read identity. Acceptance can resume when that access is available. The [result scaffold](IMPLEMENTATION-RESULT.md) shows where to record the tested revision and actual evidence.
+**Illustrative status: BLOCKED.** In this example, the implementation and synthetic CLI rehearsal are complete, and the feature branch was pushed and verified on GitHub. The importer usage and recovery instructions explain how to replay the same file. The required staging comparison is open because there is no authorized staging read identity. Acceptance can resume when that access is available. The [result scaffold](IMPLEMENTATION-RESULT.md) shows where to record the tested revision and actual evidence.

@@ -24,11 +24,17 @@ Omit the target from the request if the handoff or current workspace identifies 
 
 Requesting implementation includes **architecture and design, incremental tests, acceptance tests, relevant regression checks, documentation and an implementation result**. The handoff can focus on the intended change and its constraints. For a small fix, capture the design decision, executed regression and documentation impact in the delivery summary. Material changes warrant more detail where future maintainers need it.
 
+## Default GitHub delivery
+
+For a GitHub-backed project, an implementation request using this template includes committing the in-scope changes and **pushing them to the target GitHub repository**. Use the branch specified in the request or handoff. Otherwise, use the project's normal contribution branch or create a feature branch. Verify that the remote branch points to the delivered commit and link that commit in the implementation result.
+
+An explicit local-only delivery request or a project or host restriction overrides this default. If access or a push fails, preserve the local commits and report GitHub delivery as blocked. Pull requests, merges to protected or default branches, releases and deployments follow their own authorization and project rules.
+
 ## Instructions for the implementing agent
 
 1. Apply the installed skill. Use the user's explicit routing mode, or the skill's default `LOCAL_OFFLOAD`. The coordinator owns design, decomposition and independent acceptance. Route suitable bounded work to the approved local worker. Discover actual capabilities and use the skill's authorization, continuation, evidence and fallback rules.
 2. Follow the [development workflow](WORKFLOW.md) for baseline discovery, design, worker briefs, incremental tests, acceptance and delivery. Infer observable criteria from the handoff and repository, then perform the authorized work.
-3. Record the [implementation result](IMPLEMENTATION-RESULT.md) in the repository's existing result location, an authorized PR description, or the delivery summary. Link the tested revision and distinguish local verification, live verification and publication.
+3. Record the [implementation result](IMPLEMENTATION-RESULT.md) in the repository's existing result location, an authorized PR description, or the delivery summary. Link the tested revision and record the independently verified GitHub branch and commit separately from any live verification or deployment.
 4. Use the [worked example](EXAMPLE.md) if you need to see how a short handoff turns into a design, checks and a result.
 
-Adapt commands, architecture and artifacts to the target project. The installed skill and live host determine providers, tooling and execution policy. The template does not authorize repository writes, production access, pushes, releases or deployment beyond the request and applicable project instructions.
+Adapt commands, architecture and artifacts to the target project. The installed skill and live host determine providers, tooling and execution policy. Keep repository writes within the requested feature scope. Follow applicable project instructions and host controls for GitHub and any further delivery actions.
